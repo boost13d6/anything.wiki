@@ -7,7 +7,7 @@
 ### w1_team_mission_2
 ### w1_team_mission_3
 ### w1_team_mission_4, 공공데이터 주피터 노트북 불러오기
-- 맛동산, https://github.com/boost13d6/anything/pull/2
+- [x] 맛동산, https://github.com/boost13d6/anything/pull/2
 
 ## WEEK_2
 - coming soon ...
